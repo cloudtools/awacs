@@ -27,6 +27,7 @@ class ARN(BaseARN):
 Authenticate = Action("Authenticate")
 AuthorizeOAuth2Access = Action("AuthorizeOAuth2Access")
 CreateAccount = Action("CreateAccount")
+CreateBearerToken = Action("CreateBearerToken")
 CreateOAuth2PublicClient = Action("CreateOAuth2PublicClient")
 CreateOAuth2Token = Action("CreateOAuth2Token")
 CreateTrustedIdentityPropagationApplicationForConsole = Action(

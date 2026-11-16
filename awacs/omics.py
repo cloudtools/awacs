@@ -26,6 +26,7 @@ class ARN(BaseARN):
 
 AbortMultipartReadSetUpload = Action("AbortMultipartReadSetUpload")
 AcceptShare = Action("AcceptShare")
+AuthorizeRunProcessing = Action("AuthorizeRunProcessing")
 BatchDeleteReadSet = Action("BatchDeleteReadSet")
 CancelAnnotationImportJob = Action("CancelAnnotationImportJob")
 CancelRun = Action("CancelRun")

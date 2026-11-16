@@ -41,6 +41,7 @@ GetNamespace = Action("GetNamespace")
 GetTable = Action("GetTable")
 GetTableBucket = Action("GetTableBucket")
 GetTableBucketEncryption = Action("GetTableBucketEncryption")
+GetTableBucketLogging = Action("GetTableBucketLogging")
 GetTableBucketMaintenanceConfiguration = Action(
     "GetTableBucketMaintenanceConfiguration"
 )
@@ -66,6 +67,7 @@ ListTableMigrations = Action("ListTableMigrations")
 ListTables = Action("ListTables")
 ListTagsForResource = Action("ListTagsForResource")
 PutTableBucketEncryption = Action("PutTableBucketEncryption")
+PutTableBucketLogging = Action("PutTableBucketLogging")
 PutTableBucketMaintenanceConfiguration = Action(
     "PutTableBucketMaintenanceConfiguration"
 )

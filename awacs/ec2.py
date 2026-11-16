@@ -113,6 +113,9 @@ CreateCapacityReservationBySplitting = Action("CreateCapacityReservationBySplitt
 CreateCapacityReservationCancellationQuote = Action(
     "CreateCapacityReservationCancellationQuote"
 )
+CreateCapacityReservationDateChangeQuote = Action(
+    "CreateCapacityReservationDateChangeQuote"
+)
 CreateCapacityReservationFleet = Action("CreateCapacityReservationFleet")
 CreateCarrierGateway = Action("CreateCarrierGateway")
 CreateClientVpnEndpoint = Action("CreateClientVpnEndpoint")
@@ -246,6 +249,9 @@ DeleteApplicationStatusCheck = Action("DeleteApplicationStatusCheck")
 DeleteCapacityManagerDataExport = Action("DeleteCapacityManagerDataExport")
 DeleteCarrierGateway = Action("DeleteCarrierGateway")
 DeleteClientVpnEndpoint = Action("DeleteClientVpnEndpoint")
+DeleteClientVpnEndpointAuthorizationPolicy = Action(
+    "DeleteClientVpnEndpointAuthorizationPolicy"
+)
 DeleteClientVpnRoute = Action("DeleteClientVpnRoute")
 DeleteCoipCidr = Action("DeleteCoipCidr")
 DeleteCoipPool = Action("DeleteCoipPool")
@@ -411,6 +417,9 @@ DescribeCapacityReservationBillingRequests = Action(
 )
 DescribeCapacityReservationCancellationQuotes = Action(
     "DescribeCapacityReservationCancellationQuotes"
+)
+DescribeCapacityReservationDateChangeQuotes = Action(
+    "DescribeCapacityReservationDateChangeQuotes"
 )
 DescribeCapacityReservationFleets = Action("DescribeCapacityReservationFleets")
 DescribeCapacityReservationTopology = Action("DescribeCapacityReservationTopology")
@@ -742,6 +751,9 @@ GetCapacityManagerMetricData = Action("GetCapacityManagerMetricData")
 GetCapacityManagerMetricDimensions = Action("GetCapacityManagerMetricDimensions")
 GetCapacityManagerMonitoredTagKeys = Action("GetCapacityManagerMonitoredTagKeys")
 GetCapacityReservationUsage = Action("GetCapacityReservationUsage")
+GetClientVpnEndpointAuthorizationPolicy = Action(
+    "GetClientVpnEndpointAuthorizationPolicy"
+)
 GetCoipPoolUsage = Action("GetCoipPoolUsage")
 GetConsoleOutput = Action("GetConsoleOutput")
 GetConsoleScreenshot = Action("GetConsoleScreenshot")
@@ -755,6 +767,7 @@ GetGroupsForCapacityReservation = Action("GetGroupsForCapacityReservation")
 GetHostReservationPurchasePreview = Action("GetHostReservationPurchasePreview")
 GetImageAncestry = Action("GetImageAncestry")
 GetImageBlockPublicAccessState = Action("GetImageBlockPublicAccessState")
+GetImageFindings = Action("GetImageFindings")
 GetInstanceMetadataDefaults = Action("GetInstanceMetadataDefaults")
 GetInstanceTpmEkPub = Action("GetInstanceTpmEkPub")
 GetInstanceTypesFromInstanceRequirements = Action(
@@ -807,6 +820,9 @@ GetSerialConsoleAccessStatus = Action("GetSerialConsoleAccessStatus")
 GetSnapshotBlockPublicAccessState = Action("GetSnapshotBlockPublicAccessState")
 GetSpotPlacementScores = Action("GetSpotPlacementScores")
 GetSubnetCidrReservations = Action("GetSubnetCidrReservations")
+GetTransitGatewayAttachmentNatConfiguration = Action(
+    "GetTransitGatewayAttachmentNatConfiguration"
+)
 GetTransitGatewayAttachmentPropagations = Action(
     "GetTransitGatewayAttachmentPropagations"
 )
@@ -861,6 +877,9 @@ ModifyAvailabilityZoneGroup = Action("ModifyAvailabilityZoneGroup")
 ModifyCapacityReservation = Action("ModifyCapacityReservation")
 ModifyCapacityReservationFleet = Action("ModifyCapacityReservationFleet")
 ModifyClientVpnEndpoint = Action("ModifyClientVpnEndpoint")
+ModifyClientVpnEndpointAuthorizationPolicy = Action(
+    "ModifyClientVpnEndpointAuthorizationPolicy"
+)
 ModifyDefaultCreditSpecification = Action("ModifyDefaultCreditSpecification")
 ModifyEbsDefaultKmsKeyId = Action("ModifyEbsDefaultKmsKeyId")
 ModifyFleet = Action("ModifyFleet")
@@ -916,6 +935,9 @@ ModifyTrafficMirrorFilterNetworkServices = Action(
 ModifyTrafficMirrorFilterRule = Action("ModifyTrafficMirrorFilterRule")
 ModifyTrafficMirrorSession = Action("ModifyTrafficMirrorSession")
 ModifyTransitGateway = Action("ModifyTransitGateway")
+ModifyTransitGatewayAttachmentNatConfiguration = Action(
+    "ModifyTransitGatewayAttachmentNatConfiguration"
+)
 ModifyTransitGatewayMeteringPolicy = Action("ModifyTransitGatewayMeteringPolicy")
 ModifyTransitGatewayPolicyTableEntry = Action("ModifyTransitGatewayPolicyTableEntry")
 ModifyTransitGatewayPrefixListReference = Action(

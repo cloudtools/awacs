@@ -25,6 +25,7 @@ class ARN(BaseARN):
 
 
 AcceptMatch = Action("AcceptMatch")
+AllowVendedLogDeliveryForResource = Action("AllowVendedLogDeliveryForResource")
 ClaimGameServer = Action("ClaimGameServer")
 CreateAlias = Action("CreateAlias")
 CreateBuild = Action("CreateBuild")

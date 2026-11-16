@@ -26,6 +26,9 @@ class ARN(BaseARN):
 
 AcceptMarketplaceRegistration = Action("AcceptMarketplaceRegistration")
 AssociateIamRoleToResource = Action("AssociateIamRoleToResource")
+AssociateVirtualMachinesToCloudVmCluster = Action(
+    "AssociateVirtualMachinesToCloudVmCluster"
+)
 AssociateVirtualMachinesToExadbVmCluster = Action(
     "AssociateVirtualMachinesToExadbVmCluster"
 )
@@ -55,6 +58,9 @@ DeleteOdbNetwork = Action("DeleteOdbNetwork")
 DeleteOdbPeeringConnection = Action("DeleteOdbPeeringConnection")
 DeleteResourcePolicy = Action("DeleteResourcePolicy")
 DisassociateIamRoleFromResource = Action("DisassociateIamRoleFromResource")
+DisassociateVirtualMachinesFromCloudVmCluster = Action(
+    "DisassociateVirtualMachinesFromCloudVmCluster"
+)
 DisassociateVirtualMachinesFromExadbVmCluster = Action(
     "DisassociateVirtualMachinesFromExadbVmCluster"
 )
@@ -113,7 +119,12 @@ TagResource = Action("TagResource")
 UntagResource = Action("UntagResource")
 UpdateAutonomousDatabase = Action("UpdateAutonomousDatabase")
 UpdateAutonomousDatabaseBackup = Action("UpdateAutonomousDatabaseBackup")
+UpdateCloudAutonomousVmCluster = Action("UpdateCloudAutonomousVmCluster")
 UpdateCloudExadataInfrastructure = Action("UpdateCloudExadataInfrastructure")
+UpdateCloudExadataInfrastructureStorageCapacity = Action(
+    "UpdateCloudExadataInfrastructureStorageCapacity"
+)
+UpdateCloudVmCluster = Action("UpdateCloudVmCluster")
 UpdateExadbVmCluster = Action("UpdateExadbVmCluster")
 UpdateExascaleCloudExadataInfrastructure = Action(
     "UpdateExascaleCloudExadataInfrastructure"

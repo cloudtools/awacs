@@ -24,6 +24,7 @@ class ARN(BaseARN):
         )
 
 
+CreateAirflowUiUrl = Action("CreateAirflowUiUrl")
 CreateWorkflow = Action("CreateWorkflow")
 DeleteWorkflow = Action("DeleteWorkflow")
 GetTaskInstance = Action("GetTaskInstance")
