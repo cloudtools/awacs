@@ -25,6 +25,7 @@ class ARN(BaseARN):
 
 
 AddPeerCluster = Action("AddPeerCluster")
+AllowVendedLogDeliveryForResource = Action("AllowVendedLogDeliveryForResource")
 CreateCluster = Action("CreateCluster")
 CreateMultiRegionClusters = Action("CreateMultiRegionClusters")
 CreateStream = Action("CreateStream")

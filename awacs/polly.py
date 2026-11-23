@@ -24,10 +24,13 @@ class ARN(BaseARN):
         )
 
 
+CreateVoice = Action("CreateVoice")
 DeleteLexicon = Action("DeleteLexicon")
+DeleteVoice = Action("DeleteVoice")
 DescribeVoices = Action("DescribeVoices")
 GetLexicon = Action("GetLexicon")
 GetSpeechSynthesisTask = Action("GetSpeechSynthesisTask")
+GetVoice = Action("GetVoice")
 ListLexicons = Action("ListLexicons")
 ListSpeechSynthesisTasks = Action("ListSpeechSynthesisTasks")
 ListTagsForResource = Action("ListTagsForResource")

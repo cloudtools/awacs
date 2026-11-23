@@ -26,6 +26,7 @@ class ARN(BaseARN):
 
 Authenticate = Action("Authenticate")
 AuthorizeOAuth2Access = Action("AuthorizeOAuth2Access")
+BatchRevokeSessions = Action("BatchRevokeSessions")
 CreateAccount = Action("CreateAccount")
 CreateBearerToken = Action("CreateBearerToken")
 CreateOAuth2PublicClient = Action("CreateOAuth2PublicClient")
@@ -39,8 +40,10 @@ DeleteConsoleAuthorizationConfiguration = Action(
 DeleteResourcePermissionStatement = Action("DeleteResourcePermissionStatement")
 GetConsoleAuthorizationConfiguration = Action("GetConsoleAuthorizationConfiguration")
 GetResourcePolicy = Action("GetResourcePolicy")
+GetSession = Action("GetSession")
 IntrospectOAuth2Token = Action("IntrospectOAuth2Token")
 ListResourcePermissionStatements = Action("ListResourcePermissionStatements")
+ListSessions = Action("ListSessions")
 ListTrustedIdentityPropagationApplicationsForConsole = Action(
     "ListTrustedIdentityPropagationApplicationsForConsole"
 )

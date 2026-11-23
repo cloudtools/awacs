@@ -85,6 +85,7 @@ DisassociateIpGroups = Action("DisassociateIpGroups")
 DisassociateWorkspaceApplication = Action("DisassociateWorkspaceApplication")
 GetAccountLink = Action("GetAccountLink")
 GetTroubleshootingRecommendation = Action("GetTroubleshootingRecommendation")
+GetWorkspaceProactiveRecommendation = Action("GetWorkspaceProactiveRecommendation")
 ImportClientBranding = Action("ImportClientBranding")
 ImportCustomWorkspaceImage = Action("ImportCustomWorkspaceImage")
 ImportWorkspaceImage = Action("ImportWorkspaceImage")
@@ -93,6 +94,10 @@ InvokeTroubleshootingInvestigation = Action("InvokeTroubleshootingInvestigation"
 ListAccountLinks = Action("ListAccountLinks")
 ListAvailableManagementCidrRanges = Action("ListAvailableManagementCidrRanges")
 ListTroubleshootingRecommendations = Action("ListTroubleshootingRecommendations")
+ListWorkspaceProactiveRecommendationResources = Action(
+    "ListWorkspaceProactiveRecommendationResources"
+)
+ListWorkspaceProactiveRecommendations = Action("ListWorkspaceProactiveRecommendations")
 MigrateWorkspace = Action("MigrateWorkspace")
 ModifyAccount = Action("ModifyAccount")
 ModifyCertificateBasedAuthProperties = Action("ModifyCertificateBasedAuthProperties")

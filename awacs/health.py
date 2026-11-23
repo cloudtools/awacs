@@ -24,6 +24,8 @@ class ARN(BaseARN):
         )
 
 
+ConfigureTags = Action("ConfigureTags")
+ConfigureTagsForOrganization = Action("ConfigureTagsForOrganization")
 DescribeAffectedAccountsForOrganization = Action(
     "DescribeAffectedAccountsForOrganization"
 )
@@ -44,9 +46,21 @@ DescribeEventsForOrganization = Action("DescribeEventsForOrganization")
 DescribeHealthServiceStatusForOrganization = Action(
     "DescribeHealthServiceStatusForOrganization"
 )
+DescribeTagKeys = Action("DescribeTagKeys")
+DescribeTagKeysForOrganization = Action("DescribeTagKeysForOrganization")
+DescribeTags = Action("DescribeTags")
+DescribeTagsForOrganization = Action("DescribeTagsForOrganization")
+DescribeTagsOnboardingStatus = Action("DescribeTagsOnboardingStatus")
+DescribeTagsOnboardingStatusForOrganization = Action(
+    "DescribeTagsOnboardingStatusForOrganization"
+)
 DisableHealthServiceAccessForOrganization = Action(
     "DisableHealthServiceAccessForOrganization"
 )
+DisableTags = Action("DisableTags")
+DisableTagsForOrganization = Action("DisableTagsForOrganization")
 EnableHealthServiceAccessForOrganization = Action(
     "EnableHealthServiceAccessForOrganization"
 )
+EnableTags = Action("EnableTags")
+EnableTagsForOrganization = Action("EnableTagsForOrganization")

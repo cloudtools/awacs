@@ -24,6 +24,7 @@ class ARN(BaseARN):
         )
 
 
+AllowVendedLogDeliveryForResource = Action("AllowVendedLogDeliveryForResource")
 AssociateResourceTypes = Action("AssociateResourceTypes")
 BatchGetAggregateResourceConfig = Action("BatchGetAggregateResourceConfig")
 BatchGetResourceConfig = Action("BatchGetResourceConfig")

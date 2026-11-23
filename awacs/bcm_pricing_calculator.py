@@ -43,6 +43,7 @@ DeleteWorkloadEstimateUsage = Action("DeleteWorkloadEstimateUsage")
 GetBillEstimate = Action("GetBillEstimate")
 GetBillScenario = Action("GetBillScenario")
 GetPreferences = Action("GetPreferences")
+GetUsageLinesEstimatedCost = Action("GetUsageLinesEstimatedCost")
 GetWorkloadEstimate = Action("GetWorkloadEstimate")
 ListBillEstimateCommitments = Action("ListBillEstimateCommitments")
 ListBillEstimateInputCommitmentModifications = Action(

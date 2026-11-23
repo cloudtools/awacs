@@ -27,6 +27,9 @@ class ARN(BaseARN):
 AssociateAccounts = Action("AssociateAccounts")
 CreateAutomationRule = Action("CreateAutomationRule")
 DeleteAutomationRule = Action("DeleteAutomationRule")
+DeleteOrganizationEnrollmentConfiguration = Action(
+    "DeleteOrganizationEnrollmentConfiguration"
+)
 DisassociateAccounts = Action("DisassociateAccounts")
 GetAutomationEvent = Action("GetAutomationEvent")
 GetAutomationRule = Action("GetAutomationRule")
@@ -38,9 +41,16 @@ ListAutomationEvents = Action("ListAutomationEvents")
 ListAutomationRulePreview = Action("ListAutomationRulePreview")
 ListAutomationRulePreviewSummaries = Action("ListAutomationRulePreviewSummaries")
 ListAutomationRules = Action("ListAutomationRules")
+ListOrganizationEnrollmentConfigurations = Action(
+    "ListOrganizationEnrollmentConfigurations"
+)
+ListOrganizationalUnits = Action("ListOrganizationalUnits")
 ListRecommendedActionSummaries = Action("ListRecommendedActionSummaries")
 ListRecommendedActions = Action("ListRecommendedActions")
 ListTagsForResource = Action("ListTagsForResource")
+PutOrganizationEnrollmentConfiguration = Action(
+    "PutOrganizationEnrollmentConfiguration"
+)
 RollbackAutomationEvent = Action("RollbackAutomationEvent")
 StartAutomationEvent = Action("StartAutomationEvent")
 TagResource = Action("TagResource")

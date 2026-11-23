@@ -25,11 +25,16 @@ class ARN(BaseARN):
 
 
 CreateMonitor = Action("CreateMonitor")
+CreatePerformanceMonitor = Action("CreatePerformanceMonitor")
 CreateScope = Action("CreateScope")
 DeleteMonitor = Action("DeleteMonitor")
+DeletePerformanceMonitor = Action("DeletePerformanceMonitor")
 DeleteScope = Action("DeleteScope")
 GetMonitor = Action("GetMonitor")
+GetMonitorScopeSuggestions = Action("GetMonitorScopeSuggestions")
+GetPerformanceMonitor = Action("GetPerformanceMonitor")
 GetQueryResultsMonitorTopContributors = Action("GetQueryResultsMonitorTopContributors")
+GetQueryResultsPerformanceMonitor = Action("GetQueryResultsPerformanceMonitor")
 GetQueryResultsWorkloadInsightsTopContributors = Action(
     "GetQueryResultsWorkloadInsightsTopContributors"
 )
@@ -37,6 +42,7 @@ GetQueryResultsWorkloadInsightsTopContributorsData = Action(
     "GetQueryResultsWorkloadInsightsTopContributorsData"
 )
 GetQueryStatusMonitorTopContributors = Action("GetQueryStatusMonitorTopContributors")
+GetQueryStatusPerformanceMonitor = Action("GetQueryStatusPerformanceMonitor")
 GetQueryStatusWorkloadInsightsTopContributors = Action(
     "GetQueryStatusWorkloadInsightsTopContributors"
 )
@@ -45,10 +51,12 @@ GetQueryStatusWorkloadInsightsTopContributorsData = Action(
 )
 GetScope = Action("GetScope")
 ListMonitors = Action("ListMonitors")
+ListPerformanceMonitors = Action("ListPerformanceMonitors")
 ListScopes = Action("ListScopes")
 ListTagsForResource = Action("ListTagsForResource")
 Publish = Action("Publish")
 StartQueryMonitorTopContributors = Action("StartQueryMonitorTopContributors")
+StartQueryPerformanceMonitor = Action("StartQueryPerformanceMonitor")
 StartQueryWorkloadInsightsTopContributors = Action(
     "StartQueryWorkloadInsightsTopContributors"
 )
@@ -56,6 +64,7 @@ StartQueryWorkloadInsightsTopContributorsData = Action(
     "StartQueryWorkloadInsightsTopContributorsData"
 )
 StopQueryMonitorTopContributors = Action("StopQueryMonitorTopContributors")
+StopQueryPerformanceMonitor = Action("StopQueryPerformanceMonitor")
 StopQueryWorkloadInsightsTopContributors = Action(
     "StopQueryWorkloadInsightsTopContributors"
 )
@@ -65,4 +74,5 @@ StopQueryWorkloadInsightsTopContributorsData = Action(
 TagResource = Action("TagResource")
 UntagResource = Action("UntagResource")
 UpdateMonitor = Action("UpdateMonitor")
+UpdatePerformanceMonitor = Action("UpdatePerformanceMonitor")
 UpdateScope = Action("UpdateScope")
