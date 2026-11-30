@@ -27,6 +27,7 @@ class ARN(BaseARN):
 AgenticRetrieveStream = Action("AgenticRetrieveStream")
 AllowVendedLogDeliveryForResource = Action("AllowVendedLogDeliveryForResource")
 ApplyGuardrail = Action("ApplyGuardrail")
+ArchiveProject = Action("ArchiveProject")
 AssociateAgentCollaborator = Action("AssociateAgentCollaborator")
 AssociateAgentKnowledgeBase = Action("AssociateAgentKnowledgeBase")
 AssociateThirdPartyKnowledgeBase = Action("AssociateThirdPartyKnowledgeBase")
@@ -76,6 +77,7 @@ CreateModelCustomizationJob = Action("CreateModelCustomizationJob")
 CreateModelEvaluationJob = Action("CreateModelEvaluationJob")
 CreateModelImportJob = Action("CreateModelImportJob")
 CreateModelInvocationJob = Action("CreateModelInvocationJob")
+CreateProject = Action("CreateProject")
 CreatePrompt = Action("CreatePrompt")
 CreatePromptRouter = Action("CreatePromptRouter")
 CreatePromptVersion = Action("CreatePromptVersion")
@@ -83,6 +85,7 @@ CreateProvisionedModelThroughput = Action("CreateProvisionedModelThroughput")
 CreateRetrievalInstruction = Action("CreateRetrievalInstruction")
 CreateRetrievalInstructionVersion = Action("CreateRetrievalInstructionVersion")
 CreateSession = Action("CreateSession")
+DeleteAccountDataRetentionStorage = Action("DeleteAccountDataRetentionStorage")
 DeleteAgent = Action("DeleteAgent")
 DeleteAgentActionGroup = Action("DeleteAgentActionGroup")
 DeleteAgentAlias = Action("DeleteAgentAlias")
@@ -117,6 +120,10 @@ DeleteMarketplaceModelEndpoint = Action("DeleteMarketplaceModelEndpoint")
 DeleteModelInvocationLoggingConfiguration = Action(
     "DeleteModelInvocationLoggingConfiguration"
 )
+DeleteOrganizationDataRetentionStorage = Action(
+    "DeleteOrganizationDataRetentionStorage"
+)
+DeleteProjectDataRetentionStorage = Action("DeleteProjectDataRetentionStorage")
 DeletePrompt = Action("DeletePrompt")
 DeletePromptRouter = Action("DeletePromptRouter")
 DeleteProvisionedModelThroughput = Action("DeleteProvisionedModelThroughput")
@@ -131,6 +138,7 @@ EndSession = Action("EndSession")
 ExportAutomatedReasoningPolicyVersion = Action("ExportAutomatedReasoningPolicyVersion")
 GenerateQuery = Action("GenerateQuery")
 GetAccountDataRetention = Action("GetAccountDataRetention")
+GetAccountDataRetentionStorage = Action("GetAccountDataRetentionStorage")
 GetAdvancedPromptOptimizationJob = Action("GetAdvancedPromptOptimizationJob")
 GetAgent = Action("GetAgent")
 GetAgentActionGroup = Action("GetAgentActionGroup")
@@ -194,12 +202,25 @@ GetModelInvocationJob = Action("GetModelInvocationJob")
 GetModelInvocationLoggingConfiguration = Action(
     "GetModelInvocationLoggingConfiguration"
 )
+GetOrganizationDataRetentionStorage = Action("GetOrganizationDataRetentionStorage")
+GetProject = Action("GetProject")
+GetProjectDataRetentionStorage = Action("GetProjectDataRetentionStorage")
 GetPrompt = Action("GetPrompt")
 GetPromptRouter = Action("GetPromptRouter")
 GetProvisionedModelThroughput = Action("GetProvisionedModelThroughput")
 GetResourcePolicy = Action("GetResourcePolicy")
 GetRetrievalInstruction = Action("GetRetrievalInstruction")
 GetSession = Action("GetSession")
+GetTrustedAccessProgram = Action("GetTrustedAccessProgram")
+GetTrustedAccessProgramAccountEnrollment = Action(
+    "GetTrustedAccessProgramAccountEnrollment"
+)
+GetTrustedAccessProgramOrganizationEnrollment = Action(
+    "GetTrustedAccessProgramOrganizationEnrollment"
+)
+GetTrustedAccessProgramProjectEnrollment = Action(
+    "GetTrustedAccessProgramProjectEnrollment"
+)
 GetUseCaseForModelAccess = Action("GetUseCaseForModelAccess")
 IngestKnowledgeBaseDocuments = Action("IngestKnowledgeBaseDocuments")
 InvokeAgent = Action("InvokeAgent")
@@ -267,6 +288,7 @@ ListModelCustomizationJobs = Action("ListModelCustomizationJobs")
 ListModelEvaluationJobs = Action("ListModelEvaluationJobs")
 ListModelImportJobs = Action("ListModelImportJobs")
 ListModelInvocationJobs = Action("ListModelInvocationJobs")
+ListProjects = Action("ListProjects")
 ListPromptRouters = Action("ListPromptRouters")
 ListPrompts = Action("ListPrompts")
 ListProvisionedModelThroughputs = Action("ListProvisionedModelThroughputs")
@@ -274,17 +296,30 @@ ListRetrievalInstructionVersions = Action("ListRetrievalInstructionVersions")
 ListRetrievalInstructions = Action("ListRetrievalInstructions")
 ListSessions = Action("ListSessions")
 ListTagsForResource = Action("ListTagsForResource")
+ListTrustedAccessPrograms = Action("ListTrustedAccessPrograms")
 OptimizePrompt = Action("OptimizePrompt")
 PrepareAgent = Action("PrepareAgent")
 PrepareFlow = Action("PrepareFlow")
 PutAccountDataRetention = Action("PutAccountDataRetention")
+PutAccountDataRetentionStorage = Action("PutAccountDataRetentionStorage")
 PutEnforcedGuardrailConfiguration = Action("PutEnforcedGuardrailConfiguration")
 PutFoundationModelEntitlement = Action("PutFoundationModelEntitlement")
 PutInvocationStep = Action("PutInvocationStep")
 PutModelInvocationLoggingConfiguration = Action(
     "PutModelInvocationLoggingConfiguration"
 )
+PutOrganizationDataRetentionStorage = Action("PutOrganizationDataRetentionStorage")
+PutProjectDataRetentionStorage = Action("PutProjectDataRetentionStorage")
 PutResourcePolicy = Action("PutResourcePolicy")
+PutTrustedAccessProgramAccountEnrollment = Action(
+    "PutTrustedAccessProgramAccountEnrollment"
+)
+PutTrustedAccessProgramOrganizationEnrollment = Action(
+    "PutTrustedAccessProgramOrganizationEnrollment"
+)
+PutTrustedAccessProgramProjectEnrollment = Action(
+    "PutTrustedAccessProgramProjectEnrollment"
+)
 PutUseCaseForModelAccess = Action("PutUseCaseForModelAccess")
 QueryKnowledgeBase = Action("QueryKnowledgeBase")
 RegisterMarketplaceModelEndpoint = Action("RegisterMarketplaceModelEndpoint")
@@ -300,6 +335,15 @@ StartAutomatedReasoningPolicyTestWorkflow = Action(
 )
 StartFlowExecution = Action("StartFlowExecution")
 StartIngestionJob = Action("StartIngestionJob")
+StartTrustedAccessProgramAccountApplication = Action(
+    "StartTrustedAccessProgramAccountApplication"
+)
+StartTrustedAccessProgramOrganizationApplication = Action(
+    "StartTrustedAccessProgramOrganizationApplication"
+)
+StartTrustedAccessProgramProjectApplication = Action(
+    "StartTrustedAccessProgramProjectApplication"
+)
 StopAdvancedPromptOptimizationJob = Action("StopAdvancedPromptOptimizationJob")
 StopEvaluationJob = Action("StopEvaluationJob")
 StopFlowExecution = Action("StopFlowExecution")
@@ -330,6 +374,7 @@ UpdateFlowAlias = Action("UpdateFlowAlias")
 UpdateGuardrail = Action("UpdateGuardrail")
 UpdateKnowledgeBase = Action("UpdateKnowledgeBase")
 UpdateMarketplaceModelEndpoint = Action("UpdateMarketplaceModelEndpoint")
+UpdateProject = Action("UpdateProject")
 UpdatePrompt = Action("UpdatePrompt")
 UpdateProvisionedModelThroughput = Action("UpdateProvisionedModelThroughput")
 UpdateRetrievalInstruction = Action("UpdateRetrievalInstruction")
