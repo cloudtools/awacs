@@ -46,10 +46,13 @@ ListPublishers = Action("ListPublishers")
 ListRegistries = Action("ListRegistries")
 ListRegistryRecords = Action("ListRegistryRecords")
 ListTagsForResource = Action("ListTagsForResource")
+PutRecordVisibilityConfiguration = Action("PutRecordVisibilityConfiguration")
 PutResourcePolicy = Action("PutResourcePolicy")
+QuarantineRegisteredWorkload = Action("QuarantineRegisteredWorkload")
 SearchDiscoverableRegistryRecords = Action("SearchDiscoverableRegistryRecords")
 SubmitRegistryRecordForApproval = Action("SubmitRegistryRecordForApproval")
 TagResource = Action("TagResource")
+UnquarantineRegisteredWorkload = Action("UnquarantineRegisteredWorkload")
 UntagResource = Action("UntagResource")
 UpdatePublisherAssociationApprovalStatus = Action(
     "UpdatePublisherAssociationApprovalStatus"

@@ -8,7 +8,7 @@ from typing import Optional
 from .aws import Action as BaseAction
 from .aws import BaseARN
 
-service_name = "AWS FinOps Agent"
+service_name = "AWS Ops Agent for FinOps"
 prefix = "finops-agent"
 
 

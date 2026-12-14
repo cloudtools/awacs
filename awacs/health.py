@@ -46,6 +46,7 @@ DescribeEventsForOrganization = Action("DescribeEventsForOrganization")
 DescribeHealthServiceStatusForOrganization = Action(
     "DescribeHealthServiceStatusForOrganization"
 )
+DescribeServiceLifecycle = Action("DescribeServiceLifecycle")
 DescribeTagKeys = Action("DescribeTagKeys")
 DescribeTagKeysForOrganization = Action("DescribeTagKeysForOrganization")
 DescribeTags = Action("DescribeTags")

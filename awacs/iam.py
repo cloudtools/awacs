@@ -29,6 +29,7 @@ AddClientIDToOpenIDConnectProvider = Action("AddClientIDToOpenIDConnectProvider"
 AddRoleToInstanceProfile = Action("AddRoleToInstanceProfile")
 AddUserToGroup = Action("AddUserToGroup")
 AssociateDelegationRequest = Action("AssociateDelegationRequest")
+AssociateWorkloadIdentityTemplate = Action("AssociateWorkloadIdentityTemplate")
 AttachGroupPolicy = Action("AttachGroupPolicy")
 AttachRolePolicy = Action("AttachRolePolicy")
 AttachUserPolicy = Action("AttachUserPolicy")
@@ -48,6 +49,11 @@ CreateServiceLinkedRole = Action("CreateServiceLinkedRole")
 CreateServiceSpecificCredential = Action("CreateServiceSpecificCredential")
 CreateUser = Action("CreateUser")
 CreateVirtualMFADevice = Action("CreateVirtualMFADevice")
+CreateWorkloadIdentityProvider = Action("CreateWorkloadIdentityProvider")
+CreateWorkloadIdentityProviderOutboundSigner = Action(
+    "CreateWorkloadIdentityProviderOutboundSigner"
+)
+CreateWorkloadIdentityTemplate = Action("CreateWorkloadIdentityTemplate")
 DeactivateMFADevice = Action("DeactivateMFADevice")
 DeleteAccessKey = Action("DeleteAccessKey")
 DeleteAccountAlias = Action("DeleteAccountAlias")
@@ -73,20 +79,40 @@ DeleteUser = Action("DeleteUser")
 DeleteUserPermissionsBoundary = Action("DeleteUserPermissionsBoundary")
 DeleteUserPolicy = Action("DeleteUserPolicy")
 DeleteVirtualMFADevice = Action("DeleteVirtualMFADevice")
+DeleteWorkloadIdentityProvider = Action("DeleteWorkloadIdentityProvider")
+DeleteWorkloadIdentityProviderOutboundSigner = Action(
+    "DeleteWorkloadIdentityProviderOutboundSigner"
+)
+DeleteWorkloadIdentityProviderResourcePolicy = Action(
+    "DeleteWorkloadIdentityProviderResourcePolicy"
+)
+DeleteWorkloadIdentityTemplate = Action("DeleteWorkloadIdentityTemplate")
+DeleteWorkloadIdentityTemplateAttestationPolicy = Action(
+    "DeleteWorkloadIdentityTemplateAttestationPolicy"
+)
 DetachGroupPolicy = Action("DetachGroupPolicy")
 DetachRolePolicy = Action("DetachRolePolicy")
 DetachUserPolicy = Action("DetachUserPolicy")
+DisableOrganizationLevelResources = Action("DisableOrganizationLevelResources")
 DisableOrganizationsRootCredentialsManagement = Action(
     "DisableOrganizationsRootCredentialsManagement"
 )
 DisableOrganizationsRootSessions = Action("DisableOrganizationsRootSessions")
 DisableOutboundWebIdentityFederation = Action("DisableOutboundWebIdentityFederation")
+DisableWorkloadIdentityProviderOutboundSigner = Action(
+    "DisableWorkloadIdentityProviderOutboundSigner"
+)
+DisassociateWorkloadIdentityTemplate = Action("DisassociateWorkloadIdentityTemplate")
 EnableMFADevice = Action("EnableMFADevice")
+EnableOrganizationLevelResources = Action("EnableOrganizationLevelResources")
 EnableOrganizationsRootCredentialsManagement = Action(
     "EnableOrganizationsRootCredentialsManagement"
 )
 EnableOrganizationsRootSessions = Action("EnableOrganizationsRootSessions")
 EnableOutboundWebIdentityFederation = Action("EnableOutboundWebIdentityFederation")
+EnableWorkloadIdentityProviderOutboundSigner = Action(
+    "EnableWorkloadIdentityProviderOutboundSigner"
+)
 FinalizeSmsMfaRegistration = Action("FinalizeSmsMfaRegistration")
 GenerateCredentialReport = Action("GenerateCredentialReport")
 GenerateOrganizationsAccessReport = Action("GenerateOrganizationsAccessReport")
@@ -129,6 +155,17 @@ GetServiceLastAccessedDetailsWithEntities = Action(
 GetServiceLinkedRoleDeletionStatus = Action("GetServiceLinkedRoleDeletionStatus")
 GetUser = Action("GetUser")
 GetUserPolicy = Action("GetUserPolicy")
+GetWorkloadIdentityProvider = Action("GetWorkloadIdentityProvider")
+GetWorkloadIdentityProviderDeletionStatus = Action(
+    "GetWorkloadIdentityProviderDeletionStatus"
+)
+GetWorkloadIdentityProviderResourcePolicy = Action(
+    "GetWorkloadIdentityProviderResourcePolicy"
+)
+GetWorkloadIdentityTemplate = Action("GetWorkloadIdentityTemplate")
+GetWorkloadIdentityTemplateAttestationPolicy = Action(
+    "GetWorkloadIdentityTemplateAttestationPolicy"
+)
 ListAccessKeys = Action("ListAccessKeys")
 ListAccountAliases = Action("ListAccountAliases")
 ListAttachedGroupPolicies = Action("ListAttachedGroupPolicies")
@@ -167,13 +204,27 @@ ListUserPolicies = Action("ListUserPolicies")
 ListUserTags = Action("ListUserTags")
 ListUsers = Action("ListUsers")
 ListVirtualMFADevices = Action("ListVirtualMFADevices")
+ListWorkloadIdentityProviderOutboundSigners = Action(
+    "ListWorkloadIdentityProviderOutboundSigners"
+)
+ListWorkloadIdentityProviderTags = Action("ListWorkloadIdentityProviderTags")
+ListWorkloadIdentityProviders = Action("ListWorkloadIdentityProviders")
+ListWorkloadIdentityTemplateTags = Action("ListWorkloadIdentityTemplateTags")
+ListWorkloadIdentityTemplates = Action("ListWorkloadIdentityTemplates")
 PassRole = Action("PassRole")
+PassWorkloadIdentityTemplate = Action("PassWorkloadIdentityTemplate")
 PutAccountProperties = Action("PutAccountProperties")
 PutGroupPolicy = Action("PutGroupPolicy")
 PutRolePermissionsBoundary = Action("PutRolePermissionsBoundary")
 PutRolePolicy = Action("PutRolePolicy")
 PutUserPermissionsBoundary = Action("PutUserPermissionsBoundary")
 PutUserPolicy = Action("PutUserPolicy")
+PutWorkloadIdentityProviderResourcePolicy = Action(
+    "PutWorkloadIdentityProviderResourcePolicy"
+)
+PutWorkloadIdentityTemplateAttestationPolicy = Action(
+    "PutWorkloadIdentityTemplateAttestationPolicy"
+)
 RejectDelegationRequest = Action("RejectDelegationRequest")
 RemoveClientIDFromOpenIDConnectProvider = Action(
     "RemoveClientIDFromOpenIDConnectProvider"
@@ -197,6 +248,8 @@ TagRole = Action("TagRole")
 TagSAMLProvider = Action("TagSAMLProvider")
 TagServerCertificate = Action("TagServerCertificate")
 TagUser = Action("TagUser")
+TagWorkloadIdentityProvider = Action("TagWorkloadIdentityProvider")
+TagWorkloadIdentityTemplate = Action("TagWorkloadIdentityTemplate")
 UntagInstanceProfile = Action("UntagInstanceProfile")
 UntagMFADevice = Action("UntagMFADevice")
 UntagOpenIDConnectProvider = Action("UntagOpenIDConnectProvider")
@@ -205,12 +258,15 @@ UntagRole = Action("UntagRole")
 UntagSAMLProvider = Action("UntagSAMLProvider")
 UntagServerCertificate = Action("UntagServerCertificate")
 UntagUser = Action("UntagUser")
+UntagWorkloadIdentityProvider = Action("UntagWorkloadIdentityProvider")
+UntagWorkloadIdentityTemplate = Action("UntagWorkloadIdentityTemplate")
 UpdateAccessKey = Action("UpdateAccessKey")
 UpdateAccountEmailAddress = Action("UpdateAccountEmailAddress")
 UpdateAccountName = Action("UpdateAccountName")
 UpdateAccountPasswordPolicy = Action("UpdateAccountPasswordPolicy")
 UpdateAssumeRolePolicy = Action("UpdateAssumeRolePolicy")
 UpdateCloudFrontPublicKey = Action("UpdateCloudFrontPublicKey")
+UpdateDelegationRequest = Action("UpdateDelegationRequest")
 UpdateGroup = Action("UpdateGroup")
 UpdateLoginProfile = Action("UpdateLoginProfile")
 UpdateOpenIDConnectProvider = Action("UpdateOpenIDConnectProvider")
@@ -223,6 +279,9 @@ UpdateServerCertificate = Action("UpdateServerCertificate")
 UpdateServiceSpecificCredential = Action("UpdateServiceSpecificCredential")
 UpdateSigningCertificate = Action("UpdateSigningCertificate")
 UpdateUser = Action("UpdateUser")
+UpdateWorkloadIdentityProviderOutboundSigner = Action(
+    "UpdateWorkloadIdentityProviderOutboundSigner"
+)
 UploadCloudFrontPublicKey = Action("UploadCloudFrontPublicKey")
 UploadSSHPublicKey = Action("UploadSSHPublicKey")
 UploadServerCertificate = Action("UploadServerCertificate")

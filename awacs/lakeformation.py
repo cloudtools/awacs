@@ -25,6 +25,7 @@ class ARN(BaseARN):
 
 
 AddLFTagsToResource = Action("AddLFTagsToResource")
+AnalyzeAccess = Action("AnalyzeAccess")
 AttachRLSPolicy = Action("AttachRLSPolicy")
 BatchGrantPermissions = Action("BatchGrantPermissions")
 BatchRevokePermissions = Action("BatchRevokePermissions")
@@ -67,6 +68,7 @@ GetQueryStatistics = Action("GetQueryStatistics")
 GetRLSPolicy = Action("GetRLSPolicy")
 GetResourceLFTags = Action("GetResourceLFTags")
 GetTableObjects = Action("GetTableObjects")
+GetTemporaryGlueFunctionCredentials = Action("GetTemporaryGlueFunctionCredentials")
 GetTemporaryGluePartitionCredentials = Action("GetTemporaryGluePartitionCredentials")
 GetTemporaryGlueTableCredentials = Action("GetTemporaryGlueTableCredentials")
 GetWorkUnitResults = Action("GetWorkUnitResults")

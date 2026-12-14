@@ -40,6 +40,7 @@ CancelDomainConfigChange = Action("CancelDomainConfigChange")
 CancelElasticsearchServiceSoftwareUpdate = Action(
     "CancelElasticsearchServiceSoftwareUpdate"
 )
+CancelIngestionJob = Action("CancelIngestionJob")
 CancelServiceSoftwareUpdate = Action("CancelServiceSoftwareUpdate")
 CompareDomainConfiguration = Action("CompareDomainConfiguration")
 CreateApplication = Action("CreateApplication")
@@ -48,6 +49,8 @@ CreateDomain = Action("CreateDomain")
 CreateElasticsearchDomain = Action("CreateElasticsearchDomain")
 CreateElasticsearchServiceRole = Action("CreateElasticsearchServiceRole")
 CreateIndex = Action("CreateIndex")
+CreateIngestionJob = Action("CreateIngestionJob")
+CreateIngestionStream = Action("CreateIngestionStream")
 CreateOutboundConnection = Action("CreateOutboundConnection")
 CreateOutboundCrossClusterSearchConnection = Action(
     "CreateOutboundCrossClusterSearchConnection"
@@ -67,6 +70,7 @@ DeleteInboundCrossClusterSearchConnection = Action(
     "DeleteInboundCrossClusterSearchConnection"
 )
 DeleteIndex = Action("DeleteIndex")
+DeleteIngestionStream = Action("DeleteIngestionStream")
 DeleteOutboundConnection = Action("DeleteOutboundConnection")
 DeleteOutboundCrossClusterSearchConnection = Action(
     "DeleteOutboundCrossClusterSearchConnection"
@@ -131,6 +135,8 @@ GetDefaultApplicationSetting = Action("GetDefaultApplicationSetting")
 GetDirectQueryDataSource = Action("GetDirectQueryDataSource")
 GetDomainMaintenanceStatus = Action("GetDomainMaintenanceStatus")
 GetIndex = Action("GetIndex")
+GetIngestionJob = Action("GetIngestionJob")
+GetIngestionStream = Action("GetIngestionStream")
 GetMigration = Action("GetMigration")
 GetPackageVersionHistory = Action("GetPackageVersionHistory")
 GetUpgradeHistory = Action("GetUpgradeHistory")
@@ -148,6 +154,8 @@ ListDomainsForPackage = Action("ListDomainsForPackage")
 ListElasticsearchInstanceTypeDetails = Action("ListElasticsearchInstanceTypeDetails")
 ListElasticsearchInstanceTypes = Action("ListElasticsearchInstanceTypes")
 ListElasticsearchVersions = Action("ListElasticsearchVersions")
+ListIngestionJobs = Action("ListIngestionJobs")
+ListIngestionStreams = Action("ListIngestionStreams")
 ListInsights = Action("ListInsights")
 ListInstanceTypeDetails = Action("ListInstanceTypeDetails")
 ListInstanceTypes = Action("ListInstanceTypes")

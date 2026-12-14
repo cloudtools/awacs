@@ -111,6 +111,7 @@ NotifyReplicationServerAuthenticationForDrs = Action(
 )
 NotifyVolumeEventForDrs = Action("NotifyVolumeEventForDrs")
 PutLaunchAction = Action("PutLaunchAction")
+RebindSourceServer = Action("RebindSourceServer")
 ReorderRecoveryPlanSteps = Action("ReorderRecoveryPlanSteps")
 RetryDataReplication = Action("RetryDataReplication")
 RetryRecoveryPlanExecutionStep = Action("RetryRecoveryPlanExecutionStep")

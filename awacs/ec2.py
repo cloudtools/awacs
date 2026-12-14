@@ -36,6 +36,9 @@ AcceptTransitGatewayMulticastDomainAssociations = Action(
     "AcceptTransitGatewayMulticastDomainAssociations"
 )
 AcceptTransitGatewayPeeringAttachment = Action("AcceptTransitGatewayPeeringAttachment")
+AcceptTransitGatewaySseConnectAttachment = Action(
+    "AcceptTransitGatewaySseConnectAttachment"
+)
 AcceptTransitGatewayVpcAttachment = Action("AcceptTransitGatewayVpcAttachment")
 AcceptVpcEndpointConnections = Action("AcceptVpcEndpointConnections")
 AcceptVpcPeeringConnection = Action("AcceptVpcPeeringConnection")
@@ -215,6 +218,9 @@ CreateTransitGatewayMeteringPolicyEntry = Action(
     "CreateTransitGatewayMeteringPolicyEntry"
 )
 CreateTransitGatewayMulticastDomain = Action("CreateTransitGatewayMulticastDomain")
+CreateTransitGatewayNetworkFunctionAttachment = Action(
+    "CreateTransitGatewayNetworkFunctionAttachment"
+)
 CreateTransitGatewayPeeringAttachment = Action("CreateTransitGatewayPeeringAttachment")
 CreateTransitGatewayPolicyTable = Action("CreateTransitGatewayPolicyTable")
 CreateTransitGatewayPolicyTableEntry = Action("CreateTransitGatewayPolicyTableEntry")
@@ -341,6 +347,9 @@ DeleteTransitGatewayMeteringPolicyEntry = Action(
     "DeleteTransitGatewayMeteringPolicyEntry"
 )
 DeleteTransitGatewayMulticastDomain = Action("DeleteTransitGatewayMulticastDomain")
+DeleteTransitGatewayNetworkFunctionAttachment = Action(
+    "DeleteTransitGatewayNetworkFunctionAttachment"
+)
 DeleteTransitGatewayPeeringAttachment = Action("DeleteTransitGatewayPeeringAttachment")
 DeleteTransitGatewayPolicyTable = Action("DeleteTransitGatewayPolicyTable")
 DeleteTransitGatewayPolicyTableEntry = Action("DeleteTransitGatewayPolicyTableEntry")
@@ -585,6 +594,9 @@ DescribeTransitGatewayMeteringPolicies = Action(
 DescribeTransitGatewayMulticastDomains = Action(
     "DescribeTransitGatewayMulticastDomains"
 )
+DescribeTransitGatewayNetworkFunctionAttachments = Action(
+    "DescribeTransitGatewayNetworkFunctionAttachments"
+)
 DescribeTransitGatewayPeeringAttachments = Action(
     "DescribeTransitGatewayPeeringAttachments"
 )
@@ -739,6 +751,7 @@ ExportTransitGatewayRoutes = Action("ExportTransitGatewayRoutes")
 ExportVerifiedAccessInstanceClientConfiguration = Action(
     "ExportVerifiedAccessInstanceClientConfiguration"
 )
+FailoverVolumes = Action("FailoverVolumes")
 GetActiveVpnTunnelStatus = Action("GetActiveVpnTunnelStatus")
 GetAllowedImagesSettings = Action("GetAllowedImagesSettings")
 GetAssociatedEnclaveCertificateIamRoles = Action(
@@ -939,6 +952,9 @@ ModifyTransitGatewayAttachmentNatConfiguration = Action(
     "ModifyTransitGatewayAttachmentNatConfiguration"
 )
 ModifyTransitGatewayMeteringPolicy = Action("ModifyTransitGatewayMeteringPolicy")
+ModifyTransitGatewayNetworkFunctionAttachment = Action(
+    "ModifyTransitGatewayNetworkFunctionAttachment"
+)
 ModifyTransitGatewayPolicyTableEntry = Action("ModifyTransitGatewayPolicyTableEntry")
 ModifyTransitGatewayPrefixListReference = Action(
     "ModifyTransitGatewayPrefixListReference"
@@ -1011,6 +1027,9 @@ RejectTransitGatewayMulticastDomainAssociations = Action(
     "RejectTransitGatewayMulticastDomainAssociations"
 )
 RejectTransitGatewayPeeringAttachment = Action("RejectTransitGatewayPeeringAttachment")
+RejectTransitGatewaySseConnectAttachment = Action(
+    "RejectTransitGatewaySseConnectAttachment"
+)
 RejectTransitGatewayVpcAttachment = Action("RejectTransitGatewayVpcAttachment")
 RejectVpcEndpointConnections = Action("RejectVpcEndpointConnections")
 RejectVpcPeeringConnection = Action("RejectVpcPeeringConnection")

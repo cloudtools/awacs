@@ -24,4 +24,7 @@ class ARN(BaseARN):
         )
 
 
+GetBenefitRedemption = Action("GetBenefitRedemption")
 GetSpendSummary = Action("GetSpendSummary")
+ListBenefitRedemptions = Action("ListBenefitRedemptions")
+StartBenefitRedemption = Action("StartBenefitRedemption")
