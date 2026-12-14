@@ -74,6 +74,7 @@ IGNORED_SERVICE_ALIASES = {
     "AWS Marketplace Image Building Service": "aws-marketplace",
     "AWS Marketplace Metering Service": "aws-marketplace",
     "AWS Marketplace Private Marketplace": "aws-marketplace",
+    "AWS Marketplace Procurement System Integration": "aws-marketplace",
     "AWS Marketplace Procurement Systems Integration": "aws-marketplace",
     "AWS Marketplace Reporting": "aws-marketplace",
     "AWS Marketplace Seller Reporting": "aws-marketplace",
