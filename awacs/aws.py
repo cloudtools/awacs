@@ -140,9 +140,15 @@ class Condition(AWSHelperFn):
             raise TypeError
 
     def JSONrepr(self) -> dict:
-        d = {}
+        d: Dict[str, dict] = {}
         for c in self.conditions:
-            d[c.condition] = c.get_dict()
+            block = d.setdefault(c.condition, {})
+            for key, value in c.get_dict().items():
+                if key in block and block[key] != value:
+                    raise ValueError(
+                        "%s has two different values for %s" % (c.condition, key)
+                    )
+                block[key] = value
         return d
 
 
